@@ -1,0 +1,17 @@
+## PDFReport Samples
+
+- [How to create a report from a generic list?](https://github.com/VahidN/PdfReport/tree/master/Samples/PdfReportSamples/IList/)
+- [How to add calculated fields to a PDF report?](https://github.com/VahidN/PdfReport/tree/master/Samples/PdfReportSamples/CalculatedFields/)
+- [How to use different data sources and then merge them together as a single report file?](https://github.com/VahidN/PdfReport/tree/master/Samples/PdfReportSamples/MergePdfFiles/)
+- [How to manage and access PdfReport's events?](https://github.com/VahidN/PdfReport/tree/master/Samples/PdfReportSamples/Events/)
+- [How to create a report from file system's images?](https://github.com/VahidN/PdfReport/tree/master/Samples/PdfReportSamples/ImageFilePath/)
+- [How to customize a report's header using HTML?](https://github.com/VahidN/PdfReport/tree/master/Samples/PdfReportSamples/HtmlHeader/)
+- [How to customize a report's cell template using HTML?](https://github.com/VahidN/PdfReport/tree/master/Samples/PdfReportSamples/HtmlCellTemplate/)
+- [How to use data annotations to simplify defining column's properties?](ttps://github.com/VahidN/PdfReport/tree/master/Samples/PdfReportSamples/DataAnnotations/)
+- [How to create and add a new custom row between the available rows?](https://github.com/VahidN/PdfReport/tree/master/Samples/PdfReportSamples/InjectCustomRows/)
+- [How to create an inline custom cell's template](https://github.com/VahidN/PdfReport/tree/master/Samples/PdfReportSamples/InlineProviders/)
+- [How to create an in-memory PDF report for ASP.NET applications?](https://github.com/VahidN/PdfReport/tree/master/Samples/PdfReportSamples/InMemory/)
+- [How to create a Mailing Labels report?](https://github.com/VahidN/PdfReport/tree/master/Samples/PdfReportSamples/MailingLabel/)
+- [How to create master-detail reports from one-to-many relationships?](https://github.com/VahidN/PdfReport/tree/master/Samples/PdfReportSamples/MasterDetails/)
+- [How to create multi-columns reports?](https://github.com/VahidN/PdfReport/tree/master/Samples/PdfReportSamples/WrapGroupsInColumns/)
+- [How to create reports with dynamically created columns?](https://github.com/VahidN/PdfReport/tree/master/Samples/PdfReportSamples/AdHocColumns/)
