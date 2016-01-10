@@ -7,7 +7,7 @@
 - [How to create a report from file system's images?](https://github.com/VahidN/PdfReport/tree/master/Samples/PdfReportSamples/ImageFilePath/)
 - [How to customize a report's header using HTML?](https://github.com/VahidN/PdfReport/tree/master/Samples/PdfReportSamples/HtmlHeader/)
 - [How to customize a report's cell template using HTML?](https://github.com/VahidN/PdfReport/tree/master/Samples/PdfReportSamples/HtmlCellTemplate/)
-- [How to use data annotations to simplify defining column's properties?](ttps://github.com/VahidN/PdfReport/tree/master/Samples/PdfReportSamples/DataAnnotations/)
+- [How to use data annotations to simplify defining column's properties?](https://github.com/VahidN/PdfReport/tree/master/Samples/PdfReportSamples/DataAnnotations/)
 - [How to create and add a new custom row between the available rows?](https://github.com/VahidN/PdfReport/tree/master/Samples/PdfReportSamples/InjectCustomRows/)
 - [How to create an inline custom cell's template](https://github.com/VahidN/PdfReport/tree/master/Samples/PdfReportSamples/InlineProviders/)
 - [How to create an in-memory PDF report for ASP.NET applications?](https://github.com/VahidN/PdfReport/tree/master/Samples/PdfReportSamples/InMemory/)
