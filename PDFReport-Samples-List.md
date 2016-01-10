@@ -1,5 +1,3 @@
-## PDFReport Samples
-
 - [How to create a report from a generic list?](https://github.com/VahidN/PdfReport/tree/master/Samples/PdfReportSamples/IList/)
 - [How to add calculated fields to a PDF report?](https://github.com/VahidN/PdfReport/tree/master/Samples/PdfReportSamples/CalculatedFields/)
 - [How to use different data sources and then merge them together as a single report file?](https://github.com/VahidN/PdfReport/tree/master/Samples/PdfReportSamples/MergePdfFiles/)
