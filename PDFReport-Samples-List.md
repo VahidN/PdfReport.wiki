@@ -13,3 +13,4 @@
 - [How to create master-detail reports from one-to-many relationships?](https://github.com/VahidN/PdfReport/tree/master/Samples/PdfReportSamples/MasterDetails/)
 - [How to create multi-columns reports?](https://github.com/VahidN/PdfReport/tree/master/Samples/PdfReportSamples/WrapGroupsInColumns/)
 - [How to create reports with dynamically created columns?](https://github.com/VahidN/PdfReport/tree/master/Samples/PdfReportSamples/AdHocColumns/)
+- [How to disable printing on a PDF file?](https://github.com/VahidN/PdfReport/tree/master/Samples/PdfReportSamples/DigitalSignature)
